@@ -1,5 +1,6 @@
 const countries = [
   {place:'United States',country:'USA',x:25.1,y:27.8,projects:[
+    ['MASTERY. CRM','project-portfolio.html#mastery-crm'],['MASTERY. Mobile Platform','project-portfolio.html#mastery-mobile'],
     ['Infuse','https://infuse.com/'],['System X','https://systemx.com/'],
     ['New Bible — Google Play','https://play.google.com/store/apps/details?id=com.sirma.mobile.bible.android'],
     ['CIBT Visas','https://cibtvisas.com/'],['Skyly','https://skylyapp.com/']
